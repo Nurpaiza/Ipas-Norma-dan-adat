@@ -1,0 +1,1 @@
+# Ipas-Norma-dan-adat
